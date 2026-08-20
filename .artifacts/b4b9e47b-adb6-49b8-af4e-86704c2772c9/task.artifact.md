@@ -1,0 +1,16 @@
+- [x] Adicionar `comboBoxUf` ao `strings.xml`
+- [x] Atualizar IDs e layout no `activity_main.xml`
+- [x] Ajustar driver MySQL em `ConexaoMySQL.java`
+- [x] Adicionar `usesCleartextTraffic` no `AndroidManifest.xml`
+- [x] Implementar a lógica da `MainActivity.java` (Replicação do exemplo)
+- [x] Criar modelo `Endereco.java`
+- [x] Criar layout de item `item_endereco.xml`
+- [x] Criar layout da tela de lista `activity_listar_enderecos.xml`
+- [x] Criar adaptador `EnderecoAdapter.java`
+- [x] Criar lógica da tela de lista `ListarEnderecosActivity.java`
+- [x] Adicionar navegação na `MainActivity` e `CadastroActivity`
+- [x] Registrar nova activity no `AndroidManifest.xml`
+- [x] Verificar funcionalidade de exclusão
+- [x] Criar layout de Splash `activity_splash.xml`
+- [x] Criar lógica de Splash `SplashActivity.java`
+- [x] Configurar Splash como Launcher no `AndroidManifest.xml`

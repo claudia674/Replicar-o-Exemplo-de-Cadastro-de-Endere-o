@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#333333</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Cores Suaves e Neutras (Paleta Pastel/Muted) -->
+    <color name="purple_500">#B39DDB</color> <!-- Lavanda Suave -->
+    <color name="purple_700">#7986CB</color> <!-- Indigo Suave para Texto -->
+    <color name="teal_200">#B2DFDB</color>
+    <color name="teal_700">#80CBC4</color>
+
+    <color name="success_green">#C8E6C9</color> <!-- Verde Menta Claro -->
+    <color name="error_red">#FFCDD2</color>    <!-- Rosa/Vermelho Pastel -->
+    <color name="primary_blue">#BBDEFB</color>  <!-- Azul Bebê -->
+    <color name="light_gray">#EEEEEE</color>
+    <color name="background_splash">#FAFAFA</color> <!-- Off-White Neutro -->
+
+    <!-- Cor para texto em botões claros -->
+    <color name="text_dark">#444444</color>
+</resources>
